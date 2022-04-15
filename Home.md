@@ -1,1 +1,1 @@
-Welcome to the spleeter_dynamic_library wiki!
+https://github.com/KangChou/spleeter_dynamic_library
